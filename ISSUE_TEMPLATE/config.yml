@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://docs.trezalabs.com
+    about: Check out our documentation for guides and API references
+  - name: Community Chat
+    url: https://t.me/trezalabs
+    about: Join our Telegram for questions and discussions
+  - name: Security Vulnerabilities
+    url: https://github.com/treza-labs/.github/blob/main/SECURITY.md
+    about: Please report security vulnerabilities privately via our security policy
